@@ -1,30 +1,17 @@
-# Python
+# Ignore virtual environment
+venv/
+
+# Ignore data
+Data/
+data/raw/
+
+# Ignore temporary files
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.swp
+*.ipynb_checkpoints
 
-# Virtual environment
-venv/
-.env/
-.env.*
-
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# Data
-data/raw/
-data/processed/
-
-# Logs
-*.log
-
-# IDE/editor
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-
+# Ignore secrets
+.env

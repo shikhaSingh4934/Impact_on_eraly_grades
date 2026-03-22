@@ -2,8 +2,11 @@ import pandas as pd
 
 def clean_grade_data(df, tract_col):
     df = df.copy()
+    df.columns = df.columns.str.strip()
     df.rename(columns={tract_col: "tract"}, inplace=True)
-    df["tract"] = df["tract"].astype(int)
+    # Convert to string (NOT int)
+    df["tract"] = df["tract"].astype(str).str.strip()
+
     return df
 
 def clean_crime(df):
